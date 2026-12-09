@@ -1,0 +1,126 @@
+name: Deploy — Seminario México Actual
+
+on:
+  push:
+    branches:
+      - main          # dispara en cada push a main
+  workflow_dispatch:   # ejecución manual desde la UI de GitHub
+
+# Permisos mínimos para GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Evitar deploys paralelos; cancelar el anterior si llega uno nuevo
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # ─────────────────────────────────────────────────────────────────────
+  # JOB 1: Pipeline Python + construir el sitio estático
+  # ─────────────────────────────────────────────────────────────────────
+  build:
+    name: "Pipeline Python + Build"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependencias Python
+        run: pip install requests pandas numpy matplotlib
+
+      # ── Pipeline de datos ──────────────────────────────────────────
+      # INEGI_TOKEN debe configurarse como Secret del repositorio:
+      # GitHub repo → Settings → Secrets and variables → Actions → New secret
+      # Nombre: INEGI_TOKEN   Valor: tu-token-personal
+      - name: Mapear catálogo BISE (genera data/mapa_indicadores.json)
+        env:
+          INEGI_TOKEN: ${{ secrets.INEGI_TOKEN }}
+        run: python scripts/mapear_catalogo.py
+
+      - name: Generar JSON del frontend (data/analisis_inegi.json)
+        run: python scripts/generar_analisis.py
+
+      - name: Generar gráficas PNG con métodos numéricos
+        run: python scripts/generar_graficas.py
+
+      # ── Construir _site/ ───────────────────────────────────────────
+      # Estructura final publicada en GitHub Pages:
+      #   _site/
+      #   ├── index.html          ← redirige a web/
+      #   ├── data/
+      #   │   └── analisis_inegi.json
+      #   └── web/
+      #       ├── index.html
+      #       ├── styles.css
+      #       ├── app.js
+      #       └── assets/graficas/*.png
+      #
+      # app.js usa fetch('../data/analisis_inegi.json') que desde
+      # _site/web/ resuelve a _site/data/ → ruta correcta.
+      - name: Construir directorio _site/
+        run: |
+          mkdir -p _site/web _site/data
+
+          # Frontend
+          cp -r web/. _site/web/
+
+          # JSON de datos (lo que necesita fetch)
+          cp data/analisis_inegi.json _site/data/analisis_inegi.json
+
+          # Página raíz: redirige a /web/ automáticamente
+          cat > _site/index.html << 'EOF'
+          <!DOCTYPE html>
+          <html lang="es">
+          <head>
+            <meta charset="UTF-8">
+            <meta http-equiv="refresh" content="0; url=web/">
+            <title>Seminario México Actual — Redirigiendo…</title>
+          </head>
+          <body>
+            <p>Redirigiendo al <a href="web/">dashboard</a>…</p>
+          </body>
+          </html>
+          EOF
+
+      - name: Verificar estructura de _site/
+        run: |
+          echo "Archivos publicados:"
+          find _site -type f | sort
+          echo ""
+          echo "Tamaños clave:"
+          du -sh _site/data/analisis_inegi.json
+          du -sh _site/web/assets/graficas/
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v4
+
+      - name: Subir artefacto de Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site   # solo se publica el directorio construido
+
+  # ─────────────────────────────────────────────────────────────────────
+  # JOB 2: Deploy a GitHub Pages
+  # ─────────────────────────────────────────────────────────────────────
+  deploy:
+    name: "Deploy a GitHub Pages"
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
