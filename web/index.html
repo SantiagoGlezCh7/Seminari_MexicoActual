@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard de indicadores sociales INEGI — Seminario México Actual, UNAM">
+  <title>Indicadores Sociales INEGI · Seminario México Actual</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip link (accesibilidad) -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <header class="sitio-header" role="banner">
+    <div class="header-inner">
+      <div class="header-marca">
+        <!-- Logo conmemorativo 8M — Fundación UNAM -->
+        <img
+          src="https://www.fundacionunam.org.mx/wp-content/uploads/2017/03/MUJERESHUELLA1.jpg"
+          alt="Mujeres universitarias que dejan huella — Fundación UNAM"
+          class="logo-8m"
+          id="logo-header"
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';"
+        >
+        <div id="logo-fallback" class="logo-fallback" style="display:none;" aria-hidden="true">UNAM<br>FES Acatlán</div>
+        <div class="header-titulos">
+          <h1 class="header-h1">Indicadores Sociales México</h1>
+          <p class="header-subtitulo">Seminario México Actual · <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr></p>
+        </div>
+      </div>
+      <button
+        id="btn-alto-contraste"
+        class="btn-contraste"
+        aria-pressed="false"
+        title="Activar/desactivar modo alto contraste"
+      >⬛ Alto contraste</button>
+    </div>
+  </header>
+
+  <!-- ===== NAVEGACIÓN POR PESTAÑAS ===== -->
+  <div class="tabs-wrapper" role="navigation" aria-label="Secciones del dashboard">
+
+    <!-- Nav desktop (pestañas) -->
+    <nav class="tabs-nav" role="tablist" aria-label="Categorías de indicadores" id="tabs-nav">
+      <button role="tab" class="tab-btn tab-activa" id="btn-resumen"     aria-selected="true"  aria-controls="tab-resumen"     tabindex="0">📊 Resumen</button>
+      <button role="tab" class="tab-btn"            id="btn-violencia"   aria-selected="false" aria-controls="tab-violencia"   tabindex="-1">🔴 ENDIREH</button>
+      <button role="tab" class="tab-btn"            id="btn-inseguridad" aria-selected="false" aria-controls="tab-inseguridad" tabindex="-1">🟠 ENSU</button>
+      <button role="tab" class="tab-btn"            id="btn-tiempo"      aria-selected="false" aria-controls="tab-tiempo"      tabindex="-1">🟡 ENUT</button>
+      <button role="tab" class="tab-btn"            id="btn-defunciones" aria-selected="false" aria-controls="tab-defunciones" tabindex="-1">🔵 EDR</button>
+      <button role="tab" class="tab-btn tab-principios-btn" id="btn-principios" aria-selected="false" aria-controls="tab-principios" tabindex="-1">🎓 Principios</button>
+      <button role="tab" class="tab-btn tab-autor"  id="btn-autor"       aria-selected="false" aria-controls="tab-autor"       tabindex="-1">👤 Sobre el Autor</button>
+    </nav>
+
+    <!-- Selector móvil -->
+    <label for="select-tabs" class="sr-only">Seleccionar sección</label>
+    <select id="select-tabs" class="tabs-select" aria-label="Navegar a sección">
+      <option value="tab-resumen">📊 Resumen General</option>
+      <option value="tab-violencia">🔴 ENDIREH — Violencia</option>
+      <option value="tab-inseguridad">🟠 ENSU — Inseguridad</option>
+      <option value="tab-tiempo">🟡 ENUT — Uso del Tiempo</option>
+      <option value="tab-defunciones">🔵 EDR — Defunciones</option>
+      <option value="tab-principios">🎓 Principios UNAM</option>
+      <option value="tab-autor">👤 Sobre el Autor</option>
+    </select>
+  </div>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main id="contenido-principal" class="contenido-main">
+
+    <!-- Estado de carga -->
+    <div id="estado-carga" class="estado-carga" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      Cargando datos…
+    </div>
+
+    <!-- ── TAB 1: RESUMEN ── -->
+    <section id="tab-resumen" role="tabpanel" aria-labelledby="btn-resumen" class="tab-panel panel-activo">
+      <h2 class="seccion-titulo">Resumen General</h2>
+      <blockquote class="cita-8m">
+        El 8 de marzo no se trata solo de mirar atrás para agradecer lo conseguido, sino de mirar alrededor para ver qué falta por cambiar. Cada espacio donde una mujer puede hablar sin miedo, crecer sin techos invisibles y vivir libre de violencia es un paso real hacia una sociedad más justa.
+      </blockquote>
+      <p id="meta-descripcion" class="meta-desc">Cargando descripción…</p>
+
+      <div class="tarjetas-grid" id="tarjetas-resumen" aria-label="Tarjetas resumen por categoría">
+        <!-- Generadas por JS -->
+      </div>
+
+      <h3 class="subseccion-titulo">Comparativa CDMX vs Nacional</h3>
+      <div class="tabla-wrapper">
+        <table id="tabla-comparativa" class="tabla-datos">
+          <caption>Número de indicadores disponibles por geografía y categoría</caption>
+          <thead>
+            <tr>
+              <th scope="col">Categoría</th>
+              <th scope="col">Total indicadores</th>
+              <th scope="col">CDMX (09)</th>
+              <th scope="col">Nacional (00)</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-comparativa">
+            <!-- Generado por JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ── TAB 2: ENDIREH ── -->
+    <section id="tab-violencia" role="tabpanel" aria-labelledby="btn-violencia" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">ENDIREH — Violencia contra la Mujer</h2>
+      <p class="seccion-desc">Encuesta Nacional sobre la Dinámica de las Relaciones en los Hogares. Mide la prevalencia y modalidades de violencia contra mujeres de 15 años y más.</p>
+      <figure class="grafica-figura">
+        <img src="assets/graficas/endireh_violencia.png"
+             alt="Gráfica de indicadores ENDIREH sobre violencia contra la mujer en México"
+             loading="lazy" class="grafica-img" id="img-violencia"
+             onerror="this.closest('figure').classList.add('grafica-no-disponible'); this.alt='Gráfica no disponible — ejecutar pipeline Python para generarla';">
+        <figcaption>Fuente: INEGI · ENDIREH · API BISE v2</figcaption>
+      </figure>
+      <div class="tabla-seccion" id="tabla-seccion-violencia"><!-- JS --></div>
+      <p class="nota-metodologica">Los datos se obtienen mediante el endpoint <code>/CL_INDICATOR/null/es/BISE/2.0/</code> de la API BISE del INEGI. Indicadores con ID de 10 dígitos tienen desagregación estatal.</p>
+    </section>
+
+    <!-- ── TAB 3: ENSU ── -->
+    <section id="tab-inseguridad" role="tabpanel" aria-labelledby="btn-inseguridad" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">ENSU — Percepción de Inseguridad</h2>
+      <p class="seccion-desc">Encuesta Nacional de Seguridad Pública Urbana. Mide la percepción de inseguridad, victimización y cambios de comportamiento de la población adulta.</p>
+      <figure class="grafica-figura">
+        <img src="assets/graficas/ensu_inseguridad.png"
+             alt="Gráfica de indicadores ENSU sobre percepción de inseguridad en México"
+             loading="lazy" class="grafica-img" id="img-inseguridad"
+             onerror="this.closest('figure').classList.add('grafica-no-disponible'); this.alt='Gráfica no disponible — ejecutar pipeline Python para generarla';">
+        <figcaption>Fuente: INEGI · ENSU · API BISE v2</figcaption>
+      </figure>
+      <div class="tabla-seccion" id="tabla-seccion-inseguridad"><!-- JS --></div>
+      <p class="nota-metodologica">Los datos se obtienen mediante el endpoint <code>/CL_INDICATOR/null/es/BISE/2.0/</code> de la API BISE del INEGI. Indicadores con ID de 10 dígitos tienen desagregación estatal.</p>
+    </section>
+
+    <!-- ── TAB 4: ENUT ── -->
+    <section id="tab-tiempo" role="tabpanel" aria-labelledby="btn-tiempo" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">ENUT — Uso del Tiempo</h2>
+      <p class="seccion-desc">Encuesta Nacional sobre el Uso del Tiempo. Mide el tiempo dedicado al trabajo doméstico no remunerado, cuidado de personas y actividades del hogar.</p>
+      <figure class="grafica-figura">
+        <img src="assets/graficas/enut_uso_tiempo.png"
+             alt="Gráfica de indicadores ENUT sobre uso del tiempo en México"
+             loading="lazy" class="grafica-img" id="img-tiempo"
+             onerror="this.closest('figure').classList.add('grafica-no-disponible'); this.alt='Gráfica no disponible — ejecutar pipeline Python para generarla';">
+        <figcaption>Fuente: INEGI · ENUT · API BISE v2</figcaption>
+      </figure>
+      <div class="tabla-seccion" id="tabla-seccion-tiempo"><!-- JS --></div>
+      <p class="nota-metodologica">Los datos se obtienen mediante el endpoint <code>/CL_INDICATOR/null/es/BISE/2.0/</code> de la API BISE del INEGI. Los 48 indicadores con ID de 10 dígitos tienen desagregación para CDMX.</p>
+    </section>
+
+    <!-- ── TAB 5: EDR ── -->
+    <section id="tab-defunciones" role="tabpanel" aria-labelledby="btn-defunciones" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">EDR — Estadísticas de Defunciones</h2>
+      <p class="seccion-desc">Estadísticas de Defunciones Registradas. Incluye causas de muerte, mortalidad por grupo de edad y distribución geográfica a nivel estatal.</p>
+      <figure class="grafica-figura">
+        <img src="assets/graficas/edr_defunciones.png"
+             alt="Gráfica de indicadores EDR sobre defunciones registradas en México"
+             loading="lazy" class="grafica-img" id="img-defunciones"
+             onerror="this.closest('figure').classList.add('grafica-no-disponible'); this.alt='Gráfica no disponible — ejecutar pipeline Python para generarla';">
+        <figcaption>Fuente: INEGI · EDR · API BISE v2</figcaption>
+      </figure>
+      <div class="tabla-seccion" id="tabla-seccion-defunciones"><!-- JS --></div>
+      <p class="nota-metodologica">Los datos se obtienen mediante el endpoint <code>/CL_INDICATOR/null/es/BISE/2.0/</code> de la API BISE del INEGI. Los 19 indicadores encontrados tienen cobertura nacional y estatal.</p>
+    </section>
+
+    <!-- ── TAB 7: SOBRE EL AUTOR ── -->
+    <section id="tab-autor" role="tabpanel" aria-labelledby="btn-autor" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">Sobre el Autor</h2>
+      <div class="autor-card">
+        <p class="autor-nombre">Santiago González Chávez</p>
+        <p class="autor-adscripcion">
+          Licenciatura en <strong>Matemáticas Aplicadas y Computación (MAC)</strong> ·
+          Facultad de Estudios Superiores (FES) Acatlán, <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>
+        </p>
+        <p class="autor-perfil">
+          Estudiante con enfoque en rigor matemático y computacional desde primeros principios, ciencia e ingeniería de datos, infraestructura en la nube y rechazo a la generación superficial de código. Comprometido con compartir el conocimiento técnico de forma honesta y reproducible.
+        </p>
+        <a href="https://github.com/SantiagoGlezCh7"
+           class="autor-github"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Perfil de GitHub de Santiago González Chávez (@SantiagoGlezCh7)">
+          ⬡ GitHub · @SantiagoGlezCh7
+        </a>
+        <blockquote class="autor-reflexion">
+          <strong>Reflexión desde la FES Acatlán:</strong> El análisis cuantitativo, los métodos numéricos y la ciencia de datos no son solo herramientas de precisión técnica; son también instrumentos de justicia. Cuando aplicamos bisección, Newton-Raphson o proyecciones estadísticas a los indicadores del INEGI, estamos convirtiendo números abstractos en evidencia concreta sobre brechas estructurales de género en México. Como estudiante de MAC en la FES Acatlán, creo que nuestra responsabilidad como matemáticos computacionales es aportar ese rigor para construir espacios universitarios y urbanos más seguros, visibilizar lo que los datos revelan sobre desigualdad y poner la formalidad matemática al servicio de una sociedad más equitativa.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ── TAB 6: PRINCIPIOS UNAM ── -->
+    <section id="tab-principios" role="tabpanel" aria-labelledby="btn-principios" class="tab-panel" hidden>
+      <h2 class="seccion-titulo">Principios Universitarios</h2>
+      <p class="seccion-desc">Marco ético y académico que guía la investigación del Seminario México Actual en la <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>.</p>
+
+      <div class="principios-lista">
+
+        <details class="principio-item">
+          <summary class="principio-titulo">1. Libertad de cátedra e investigación</summary>
+          <div class="principio-desc">
+            <p>La Universidad garantiza la plena libertad de los académicos para investigar, enseñar y difundir el conocimiento sin restricciones ideológicas, políticas o económicas, dentro del marco del rigor científico y el respeto a los derechos humanos.</p>
+          </div>
+        </details>
+
+        <details class="principio-item">
+          <summary class="principio-titulo">2. Acceso universal al conocimiento</summary>
+          <div class="principio-desc">
+            <p>El conocimiento generado en la UNAM es patrimonio de la sociedad mexicana. Este proyecto publica sus datos, metodologías y código fuente de forma abierta, en concordancia con los principios de ciencia abierta (<em>open science</em>).</p>
+          </div>
+        </details>
+
+        <details class="principio-item">
+          <summary class="principio-titulo">3. Compromiso con la sociedad mexicana</summary>
+          <div class="principio-desc">
+            <p>La investigación universitaria tiene como finalidad última contribuir al bienestar de la sociedad. El análisis de indicadores de violencia, inseguridad, uso del tiempo y mortalidad busca aportar evidencia para la formulación de políticas públicas.</p>
+          </div>
+        </details>
+
+        <details class="principio-item">
+          <summary class="principio-titulo">4. Respeto a los derechos humanos</summary>
+          <div class="principio-desc">
+            <p>Todo el trabajo de investigación se desarrolla con pleno respeto a la dignidad humana. Los datos estadísticos utilizados son agregados y anonimizados, publicados por el INEGI conforme a la legislación mexicana en materia de estadística y geografía.</p>
+          </div>
+        </details>
+
+        <details class="principio-item">
+          <summary class="principio-titulo">5. Responsabilidad social y ética en el uso de datos públicos</summary>
+          <div class="principio-desc">
+            <p>El uso de datos del INEGI se realiza exclusivamente con fines académicos, citando la fuente correctamente y sin distorsionar la información. Se prohíbe el uso de este material para fines comerciales o propagandísticos.</p>
+          </div>
+        </details>
+
+        <details class="principio-item">
+          <summary class="principio-titulo">6. Transparencia en la investigación</summary>
+          <div class="principio-desc">
+            <p>Los métodos, algoritmos y criterios de selección de indicadores están documentados en el código fuente del proyecto. Cualquier usuario puede reproducir el análisis ejecutando el pipeline Python con su propio token INEGI.</p>
+          </div>
+        </details>
+
+      </div><!-- /.principios-lista -->
+    </section>
+
+  </main><!-- /#contenido-principal -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="sitio-footer" role="contentinfo">
+    <div class="footer-inner">
+      <span class="footer-marca">Universidad Nacional Autónoma de México</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <span class="footer-datos">Datos: INEGI BISE API · Seminario México Actual · © 2026</span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <button type="button" class="footer-link" id="btn-privacidad" aria-haspopup="dialog">Aviso de Privacidad</button>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="#" class="footer-link" aria-label="Ver código fuente en GitHub (placeholder)">Código fuente</a>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL AVISO DE PRIVACIDAD ===== -->
+  <dialog
+    id="modal-privacidad"
+    class="modal-privacidad"
+    aria-labelledby="modal-privacidad-titulo"
+    aria-modal="true"
+  >
+    <div class="modal-inner" role="document">
+      <h2 id="modal-privacidad-titulo" class="modal-titulo">Aviso de Privacidad</h2>
+      <p>Este sitio <strong>no recopila datos personales</strong>. Los datos mostrados provienen del INEGI (Instituto Nacional de Estadística y Geografía) mediante su API pública BISE. El uso es exclusivamente académico en el marco del Seminario México Actual, <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>.</p>
+      <p>Los archivos JSON generados por el pipeline Python son derivados de información estadística pública, conforme a la <em>Ley del Sistema Nacional de Información Estadística y Geográfica</em>.</p>
+      <p>Para cualquier consulta académica: <a href="mailto:424096368@acatlan.unam.mx">424096368@acatlan.unam.mx</a></p>
+      <div class="modal-actions">
+        <button type="button" id="btn-cerrar-modal" class="btn-primario" autofocus>Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

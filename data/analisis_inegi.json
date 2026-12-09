@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "generado": "2026-12-08",
+    "fuente": "INEGI BISE API v2",
+    "descripcion": "Indicadores sociales seleccionados para el Seminario México Actual, UNAM. Pipeline: scripts/mapear_catalogo.py",
+    "token_usado": "49c40fcd-****-****-****-e8dcfef6b568"
+  },
+  "categorias": {
+    "ENDIREH_violencia": {
+      "nombre": "ENDIREH — Violencia contra la Mujer",
+      "descripcion": "Encuesta Nacional sobre la Dinámica de las Relaciones en los Hogares. Mide la prevalencia y modalidades de violencia contra mujeres de 15 años y más.",
+      "total": 82,
+      "disponibles_cdmx": 82,
+      "disponibles_nal": 82,
+      "indicadores": [
+        {
+          "id": "6200001321",
+          "descripcion": "Presuntos delitos registrados como violencia familiar en las intervenciones de la policía estatal (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001462",
+          "descripcion": "Personas reclusas en los centros penitenciarios estatales al cierre del año por violencia familiar (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001504",
+          "descripcion": "Personas ingresadas por violencia familiar a los centros penitenciarios estatales (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001546",
+          "descripcion": "Personas egresadas por violencia familiar de los centros penitenciarios estatales (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029388",
+          "descripcion": "Porcentaje de procesados por el delito de violencia familiar registrados en procesos abiertos de primera instancia (mujeres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029413",
+          "descripcion": "Porcentaje de víctimas por el delito de violencia familiar registradas en averiguaciones previas iniciadas y carpetas de investigación abiertas (mujeres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029422",
+          "descripcion": "Porcentaje de víctimas por el delito de violencia familiar registradas en averiguaciones previas iniciadas y carpetas de investigación abiertas (hombres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029436",
+          "descripcion": "Porcentaje de víctimas por el delito de violencia familiar registradas en procesos abiertos de primera instancia (hombres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029585",
+          "descripcion": "Porcentaje de víctimas por el delito de violencia familiar registradas en procesos abiertos de primera instancia (mujeres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029597",
+          "descripcion": "Porcentaje de inculpados por el delito de violencia familiar registrados en averiguaciones previas iniciadas y carpetas de investigación abiertas (hombres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029754",
+          "descripcion": "Porcentaje de inculpados por el delito de violencia familiar registrados en averiguaciones previas iniciadas y carpetas de investigación abiertas (mujeres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200029769",
+          "descripcion": "Porcentaje de procesados por el delito de violencia familiar registrados en procesos abiertos de primera instancia (hombres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030164",
+          "descripcion": "Presuntos delitos registrados como violencia familiar en las intervenciones de la policía municipal (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030437",
+          "descripcion": "Conductas antisociales consumadas registradas en los asuntos abiertos en los juzgados estatales especializados en adolescentes asociadas a violencia familiar (primera instancia)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030455",
+          "descripcion": "Conductas antisociales consumadas registradas en los asuntos en existencia en los juzgados estatales especializados en adolescentes al cierre del año asociadas a violencia familiar (primera instancia)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030516",
+          "descripcion": "Conductas antisociales consumadas registradas en los asuntos concluidos por los juzgados estatales especializados en adolescentes asociadas a violencia familiar (primera instancia)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030717",
+          "descripcion": "Presuntos delitos consumados registrados como violencia familiar en las averiguaciones previas y carpetas de investigación determinadas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030768",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia familiar registradas en las averiguaciones previas e investigaciones pendientes en los ministerios públicos especializados en adolescentes al cierre del año",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030859",
+          "descripcion": "Presuntos delitos consumados registrados como violencia familiar en las averiguaciones previas y carpetas de investigación pendientes en las procuradurías y fiscalías generales de justicia al cierre del año (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200030898",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia familiar registradas en las investigaciones cerradas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031001",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia familiar registradas en las averiguaciones previas e investigaciones determinadas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031003",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia familiar registradas en las averiguaciones previas iniciadas e investigaciones abiertas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031004",
+          "descripcion": "Presuntos delitos consumados registrados como violencia familiar en las averiguaciones previas iniciadas y carpetas de investigación abiertas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031006",
+          "descripcion": "Presuntos delitos consumados registrados como violencia familiar en las carpetas de investigación cerradas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031390",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las investigaciones cerradas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031417",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas e investigaciones pendientes en los ministerios públicos especializados en adolescentes al cierre del año",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031429",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las investigaciones cerradas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031439",
+          "descripcion": "Presuntos delitos consumados registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas iniciadas y carpetas de investigación abiertas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031504",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas iniciadas e investigaciones abiertas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031536",
+          "descripcion": "Presuntos delitos consumados registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las carpetas de investigación cerradas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031547",
+          "descripcion": "Presuntos delitos consumados registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas y carpetas de investigación determinadas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031549",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas e investigaciones determinadas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031579",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia familiar registradas en las averiguaciones previas iniciadas e investigaciones abiertas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031600",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas e investigaciones determinadas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031640",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas y carpetas de investigación pendientes en las procuradurías y fiscalías generales de justicia al cierre del año (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031643",
+          "descripcion": "Conductas antisociales consumadas asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas iniciadas e investigaciones abiertas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031723",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia familiar registradas en las averiguaciones previas e investigaciones pendientes en los ministerios públicos especializados en adolescentes al cierre del año",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031729",
+          "descripcion": "Presuntos delitos consumados registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas y carpetas de investigación pendientes en las procuradurías y fiscalías generales de justicia al cierre del año (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031737",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia familiar registradas en las investigaciones cerradas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031762",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia familiar en las averiguaciones previas y carpetas de investigación determinadas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031789",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia familiar en las averiguaciones previas y carpetas de investigación pendientes en las procuradurías y fiscalías generales de justicia al cierre del año (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031800",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia de género en todas sus modalidades distinta a la violencia familiar registradas en las averiguaciones previas e investigaciones pendientes en los ministerios públicos especializados en adolescentes al cierre del año",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031839",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia familiar en las averiguaciones previas iniciadas y carpetas de investigación abiertas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031857",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia familiar en las carpetas de investigación cerradas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031863",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las carpetas de investigación cerradas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031876",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas y carpetas de investigación determinadas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031892",
+          "descripcion": "Presuntos delitos en grado de tentativa registrados como violencia de género en todas sus modalidades distinta a la violencia familiar en las averiguaciones previas iniciadas y carpetas de investigación abiertas por las procuradurías y fiscalías generales de justicia (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200031893",
+          "descripcion": "Conductas antisociales en grado de tentativa asociadas a violencia familiar registradas en las averiguaciones previas e investigaciones determinadas por los ministerios públicos especializados en adolescentes",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200032449",
+          "descripcion": "Personas egresadas por violencia de género en todas sus modalidades distinta a la violencia familiar de los centros penitenciarios estatales (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200032468",
+          "descripcion": "Personas ingresadas por violencia de género en todas sus modalidades distinta a la violencia familiar a los centros penitenciarios estatales (fuero común)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        }
+      ]
+    },
+    "ENSU_inseguridad": {
+      "nombre": "ENSU — Percepción de Inseguridad",
+      "descripcion": "Encuesta Nacional de Seguridad Pública Urbana. Mide la percepción de inseguridad, victimización y cambios de comportamiento de la población adulta.",
+      "total": 578,
+      "disponibles_cdmx": 577,
+      "disponibles_nal": 578,
+      "indicadores": [
+        {
+          "id": "539261",
+          "descripcion": "Indicadores económicos de coyuntura. Unidad de medida y actualización (UMA). Mensual.",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001141",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001142",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (hombres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001143",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (mujeres)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001144",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (nivel intermedio de jerarquía)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001145",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (nivel operativo de jerarquía)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001146",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (personal administrativo)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001147",
+          "descripcion": "Personal destinado a funciones de seguridad pública estatal (primer nivel jerárquico)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001345",
+          "descripcion": "Presuntos delitos registrados como delitos contra la seguridad pública en las intervenciones de la policía estatal  (fuero federal)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001369",
+          "descripcion": "Personas ingresadas por delitos contra la seguridad pública a los centros penitenciarios estatales (fuero federal)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001394",
+          "descripcion": "Personas reclusas en los centros penitenciarios estatales al cierre del año por delitos contra la seguridad pública (fuero federal)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001418",
+          "descripcion": "Personas egresadas por delitos contra la seguridad pública de los centros penitenciarios estatales (fuero federal)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001666",
+          "descripcion": "Personal destinado a funciones de seguridad pública municipal",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001667",
+          "descripcion": "Personal destinado a funciones de seguridad pública municipal (hombre)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001668",
+          "descripcion": "Personal destinado a funciones de seguridad pública municipal (mujer)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200001669",
+          "descripcion": "Personal destinado a funciones de seguridad pública municipal (no especificado)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200002086",
+          "descripcion": "Personal en las instituciones de las administraciones públicas estatales (Seguridad pública y/o tránsito)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200002201",
+          "descripcion": "Porcentaje de unidades económicas víctimas del delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200002232",
+          "descripcion": "Costo promedio del delito en unidades económicas",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200002233",
+          "descripcion": "Costo del delito en unidades económicas",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200005819",
+          "descripcion": "Costo promedio del delito en personas y hogares",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200005820",
+          "descripcion": "Costo del delito en personas y hogares",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200009721",
+          "descripcion": "Porcentaje de hogares víctimas del delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028434",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de usar joyas por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028435",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de salir a caminar por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028436",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de ir al cine o al teatro por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028437",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de frecuentar centros comerciales por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028438",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de llevar dinero en efectivo por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028439",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de visitar parientes o amigos por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028440",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de usar transporte público por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028441",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de salir de noche por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028442",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de llevar tarjeta de crédito o débito por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028443",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de salir a comer por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028444",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de viajar por carretera a otro estado o municipio por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028445",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de permitir que sus hijos menores de edad salieran por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028446",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de tomar taxi por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028447",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de ir al estadio por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028448",
+          "descripcion": "Porcentaje de la población de 18 años y más que dejo de ir a la escuela por temor a ser víctima de algún delito",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028449",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de mejorar el alumbrado en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028450",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de mejorar el ingreso de las familias en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028451",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de combatir la corrupción en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028452",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de atender el desempleo en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028453",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de construcción o mantenimiento de parques y canchas deportivas en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028454",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de operativos contra la delincuencia en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028455",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de atención a jóvenes para disminuir delincuencia juvenil en su municipio o localidad y así tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028456",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de programas de sensibilización para que la gente denuncie en su municipio o localidad y así tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028457",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de policía de barrio para coordinar la seguridad de la colonia en su municipio o localidad y así tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028458",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de mayor patrullaje y vigilancia policiaca en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028459",
+          "descripcion": "Porcentaje de la población de 18 años y más  según el conocimiento de combatir el narcotráfico en su municipio o localidad para tener una mayor seguridad pública",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200028546",
+          "descripcion": "Víctimas por otros delitos a nivel nacional",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        }
+      ]
+    },
+    "ENUT_uso_tiempo": {
+      "nombre": "ENUT — Uso del Tiempo",
+      "descripcion": "Encuesta Nacional sobre el Uso del Tiempo. Mide el tiempo dedicado al trabajo doméstico no remunerado, cuidado de personas y actividades del hogar.",
+      "total": 99,
+      "disponibles_cdmx": 48,
+      "disponibles_nal": 99,
+      "indicadores": [
+        {
+          "id": "524495",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524527",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524559",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524591",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524623",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524655",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524687",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524719",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524751",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524783",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524815",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524847",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524879",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524911",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524943",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "524975",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525088",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525121",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525154",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525187",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525220",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525253",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525286",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525319",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525352",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525407",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525441",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525475",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525509",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525569",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525601",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525633",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525665",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525697",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525729",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525761",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525793",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525825",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525857",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525889",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525921",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525953",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "525985",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526017",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526049",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526162",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526195",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526228",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526283",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        },
+        {
+          "id": "526490",
+          "descripcion": "Trabajo no remunerado en el cuidado de la salud",
+          "disponible_cdmx": false,
+          "disponible_nal": true
+        }
+      ]
+    },
+    "EDR_defunciones": {
+      "nombre": "EDR — Estadísticas de Defunciones",
+      "descripcion": "Estadísticas de Defunciones Registradas. Incluye causas de muerte, mortalidad por grupo de edad y distribución geográfica a nivel estatal.",
+      "total": 19,
+      "disponibles_cdmx": 19,
+      "disponibles_nal": 19,
+      "indicadores": [
+        {
+          "id": "1002000030",
+          "descripcion": "Defunciones registradas",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000031",
+          "descripcion": "Defunciones registradas. Hombres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000032",
+          "descripcion": "Defunciones registradas. Mujeres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000033",
+          "descripcion": "Defunciones registradas. Sexo no especificado",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000034",
+          "descripcion": "Defunciones registradas de menores de un año",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000035",
+          "descripcion": "Defunciones registradas de menores de un año. Hombres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000036",
+          "descripcion": "Defunciones registradas de menores de un año. Mujeres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "1002000037",
+          "descripcion": "Defunciones registradas de menores de un año. Sexo no especificado",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200240468",
+          "descripcion": "Índice de sobremortalidad masculina",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6200240526",
+          "descripcion": "Porcentaje de defunciones registradas por suicidio con respecto al total de muertes violentas",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6204568464",
+          "descripcion": "Trámites atendidos por las administraciones públicas estatales, solicitud de copias certificadas de actas civiles (nacimiento, matrimonio o defunción)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6204568490",
+          "descripcion": "Administraciones públicas estatales con servicio transaccional para la atención de trámites a través de sitio WEB, solicitud de copias certificadas de actas civiles (nacimiento, matrimonio o defunción)",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6207140016",
+          "descripcion": "Tasa de mortalidad infantil de las madres de 12 a 19 años",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6207140094",
+          "descripcion": "Tasa de mortalidad infantil de las madres de 35 a 49 años",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6207140132",
+          "descripcion": "Tasa de mortalidad infantil de las madres de 12 a 49 años",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6207140322",
+          "descripcion": "Tasa de mortalidad infantil de las madres de 20 a 34 años",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6300000252",
+          "descripcion": "Defunciones registradas por homicidio. Hombres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6300000264",
+          "descripcion": "Defunciones registradas por homicidio",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        },
+        {
+          "id": "6300000268",
+          "descripcion": "Defunciones registradas por homicidio. Mujeres",
+          "disponible_cdmx": true,
+          "disponible_nal": true
+        }
+      ]
+    }
+  }
+}
