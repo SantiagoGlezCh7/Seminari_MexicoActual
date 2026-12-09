@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Dashboard de indicadores sociales INEGI — Seminario México Actual, UNAM">
-  <title>Indicadores Sociales INEGI · Seminario México Actual</title>
+  <title>Indicadores Sociales INEGI · Seminario México Actual 2027-1  </title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,17 +16,14 @@
   <header class="sitio-header" role="banner">
     <div class="header-inner">
       <div class="header-marca">
-        <!-- Logo conmemorativo 8M — Fundación UNAM -->
-        <img
-          src="https://www.fundacionunam.org.mx/wp-content/uploads/2017/03/MUJERESHUELLA1.jpg"
-          alt="Mujeres universitarias que dejan huella — Fundación UNAM"
-          class="logo-8m"
-          id="logo-header"
-          onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex';"
-        >
-        <div id="logo-fallback" class="logo-fallback" style="display:none;" aria-hidden="true">UNAM<br>FES Acatlán</div>
+        <!-- Escudo UNAM inline SVG (placeholder) -->
+        <svg class="logo-unam" aria-label="Escudo UNAM" role="img" viewBox="0 0 60 60" width="60" height="60" focusable="false">
+          <circle cx="30" cy="30" r="28" fill="#003B8E" stroke="#C8972B" stroke-width="3"/>
+          <text x="50%" y="38%" dominant-baseline="middle" text-anchor="middle" fill="#C8972B" font-size="8" font-weight="700">UNAM</text>
+          <text x="50%" y="62%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-size="5">México</text>
+        </svg>
         <div class="header-titulos">
-          <h1 class="header-h1">Indicadores Sociales México</h1>
+          <h1 class="header-h1">Indicadores Sociales México sobre la Violencia a la Mujer Actual</h1>
           <p class="header-subtitulo">Seminario México Actual · <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr></p>
         </div>
       </div>
@@ -49,8 +46,7 @@
       <button role="tab" class="tab-btn"            id="btn-inseguridad" aria-selected="false" aria-controls="tab-inseguridad" tabindex="-1">🟠 ENSU</button>
       <button role="tab" class="tab-btn"            id="btn-tiempo"      aria-selected="false" aria-controls="tab-tiempo"      tabindex="-1">🟡 ENUT</button>
       <button role="tab" class="tab-btn"            id="btn-defunciones" aria-selected="false" aria-controls="tab-defunciones" tabindex="-1">🔵 EDR</button>
-      <button role="tab" class="tab-btn tab-principios-btn" id="btn-principios" aria-selected="false" aria-controls="tab-principios" tabindex="-1">🎓 Principios</button>
-      <button role="tab" class="tab-btn tab-autor"  id="btn-autor"       aria-selected="false" aria-controls="tab-autor"       tabindex="-1">👤 Sobre el Autor</button>
+      <button role="tab" class="tab-btn"            id="btn-principios"  aria-selected="false" aria-controls="tab-principios"  tabindex="-1">🎓 Principios</button>
     </nav>
 
     <!-- Selector móvil -->
@@ -78,9 +74,6 @@
     <!-- ── TAB 1: RESUMEN ── -->
     <section id="tab-resumen" role="tabpanel" aria-labelledby="btn-resumen" class="tab-panel panel-activo">
       <h2 class="seccion-titulo">Resumen General</h2>
-      <blockquote class="cita-8m">
-        El 8 de marzo no se trata solo de mirar atrás para agradecer lo conseguido, sino de mirar alrededor para ver qué falta por cambiar. Cada espacio donde una mujer puede hablar sin miedo, crecer sin techos invisibles y vivir libre de violencia es un paso real hacia una sociedad más justa.
-      </blockquote>
       <p id="meta-descripcion" class="meta-desc">Cargando descripción…</p>
 
       <div class="tarjetas-grid" id="tarjetas-resumen" aria-label="Tarjetas resumen por categoría">
@@ -176,7 +169,7 @@
           Facultad de Estudios Superiores (FES) Acatlán, <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>
         </p>
         <p class="autor-perfil">
-          Estudiante con enfoque en rigor matemático y computacional desde primeros principios, ciencia e ingeniería de datos, infraestructura en la nube y rechazo a la generación superficial de código. Comprometido con compartir el conocimiento técnico de forma honesta y reproducible.
+          Estudiante con enfoque en rigor matemático y computacional desde primeros principios, ciencia e ingeniería de datos, infraestructura en la nube y aplicando responsablemente el uso de los sistemas inteligentes. Comprometido con compartir el conocimiento técnico de forma honesta y reproducible.
         </p>
         <a href="https://github.com/SantiagoGlezCh7"
            class="autor-github"
@@ -269,7 +262,7 @@
       <h2 id="modal-privacidad-titulo" class="modal-titulo">Aviso de Privacidad</h2>
       <p>Este sitio <strong>no recopila datos personales</strong>. Los datos mostrados provienen del INEGI (Instituto Nacional de Estadística y Geografía) mediante su API pública BISE. El uso es exclusivamente académico en el marco del Seminario México Actual, <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>.</p>
       <p>Los archivos JSON generados por el pipeline Python son derivados de información estadística pública, conforme a la <em>Ley del Sistema Nacional de Información Estadística y Geográfica</em>.</p>
-      <p>Para cualquier consulta académica: <a href="mailto:424096368@acatlan.unam.mx">424096368@acatlan.unam.mx</a></p>
+      <p>Para cualquier consulta académica: <a href="mailto:seminario@unam.mx">seminario@unam.mx</a></p>
       <div class="modal-actions">
         <button type="button" id="btn-cerrar-modal" class="btn-primario" autofocus>Cerrar</button>
       </div>
